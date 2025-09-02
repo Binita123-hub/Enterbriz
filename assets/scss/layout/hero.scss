@@ -1,0 +1,94 @@
+@import "variables";
+#hero-section {
+    background: linear-gradient(to bottom, rgb(0,0,85) 0%,rgb(28,181,224) 100%);
+    padding: 110px 0;
+    position: relative;
+    overflow: hidden;
+    .bg-img {
+      animation:slide 5s ease-in-out infinite alternate;
+      bottom:-50%;
+      position:absolute;
+      z-index:9;
+      top: -50%;
+      width: 100%;
+      padding: 0 30px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .banner-wrapper {
+       position: relative;
+       z-index: 9;
+    }
+    .text-cnt {
+        color: $white;    
+        h1{
+            color: $white;
+            font-weight: 700;
+            font-family:$font-Montserrat;
+            margin-bottom: 50px;
+            span{
+              color: $blue-clr;
+            }
+            
+        }
+        h2{
+            color: $white;
+            font-weight: 700;
+            font-family: $font-Montserrat;
+            margin-bottom: 50px;
+        }
+    }
+    .bottom-cnt {
+        background: $white;
+        border-radius: 10px;
+        color: $text-clr;
+        font-weight: 700;
+        font-family: $font-Roboto-Flex;
+        padding: 9px 13px;
+        width: 100%;
+        max-width: 416px;
+        margin: 0 auto;
+    }
+    .btn-text {
+        margin-right: 10px;
+        span {
+           background: linear-gradient(to bottom, rgb(0,0,70) 1%,rgb(28,181,224) 100%); 
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;            
+        }
+    }
+  .btn {
+      font-family: $font-Mulish;
+      background: linear-gradient(to bottom, rgb(0,0,70) 1%,rgb(28,181,224) 100%); 
+      color: $white;
+      font-weight: 700;
+      padding: 12px 24px;
+      font-size: 16px;
+      text-transform: uppercase;
+      text-align: center;
+      border-radius: 12px;
+      display: inline-block;
+      transition: all 0.4s ease-in-out;
+      &:hover {
+          background: linear-gradient(to bottom, rgb(28,181,224) 0%,rgb(0,0,70) 100%);
+      }
+  }   
+
+}
+
+@keyframes slide {
+  0% {
+    transform:translateY(-25%);
+  }
+  100% {
+    transform:translateY(25%);
+  }
+}
+
+@keyframes blink {
+  from, to { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+
